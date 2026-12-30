@@ -37,9 +37,9 @@ Previous Campaign Outcome: Whether the customer subscribed in the last campaign 
 
 Age & Job Influence:
 
-* Retired individuals and professionals (e.g., management, Technician) have a higher conversion rate.
+* Retired customers, students and those in management roles have a higher conversion rate.
 
-* Unemployed and housemaid customers show lower engagement with the campaign.
+* Blue-collar, entrepreneur and services customers have a lower conversion rate.
 
 **Financial Factors:**
 
@@ -51,7 +51,7 @@ Age & Job Influence:
 
 * A longer call duration is directly correlated with higher chances of conversion.
 
-* Customers contacted via cellular performed better than those contacted via telephone.
+* Customers contacted via cellular and telephone converted at about the same rate.
 
 **Previous Marketing Campaign Impact**:
 
@@ -66,10 +66,6 @@ Age & Job Influence:
 * Pandas & NumPy (data wrangling & analysis)
 
 * Matplotlib & Seaborn (visualization)
-
-* SQL (data querying & filtering)
-
-* Machine Learning (optional: predictive modeling for campaign success)
 
 📈 **Future Scope**
 
